@@ -1,0 +1,45 @@
+.user-card {
+  margin: 20px;
+}
+
+.user-card label {
+  display: block;
+}
+
+.user-card label input {
+  margin-left : 5px;
+}
+
+.width-200 {
+  min-width: 400px;
+}
+
+.success {
+  color: darkgreen;
+  border: 2px solid lime;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.error {
+  color: firebrick;
+  border: 2px solid darkred;
+  border-radius: 10px;
+  padding: 10px;
+}
+
+.blog-card {
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 10px;
+}
+
+fieldset {
+  border-radius: 10px;
+  font-style: italic;
+}
+
+input {
+  /*border-radius: 3px;*/
+}

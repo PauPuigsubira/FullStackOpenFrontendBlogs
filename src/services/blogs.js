@@ -15,7 +15,7 @@ const addBlog = async (data) => {
   const config = {
     headers: { Authorization: token }
   }
-  
+
   try {
     const request = await axios.post(baseUrl, data, config)
     console.log(request.status)
@@ -23,8 +23,8 @@ const addBlog = async (data) => {
   } catch (e) {
     const errorMessage = e.status === 400 ? e.response.data.error : e.response.data.match(/<pre>([^<]+)/)[1]
     console.log('Error ', errorMessage)
-    return { 
-      status: e.status, 
+    return {
+      status: e.status,
       error: errorMessage
     }
   }
@@ -34,7 +34,7 @@ const updateBlog = async (data) => {
   const config = {
     headers: { Authorization: token }
   }
-  
+
   try {
     const request = await axios.put(`${baseUrl}/${data.id}`, data, config)
     console.log(request.status)
@@ -42,8 +42,8 @@ const updateBlog = async (data) => {
   } catch (e) {
     const errorMessage = e.status === 400 ? e.response.data.error : e.response.data.match(/<pre>([^<]+)/)[1]
     console.log('Error ', errorMessage)
-    return { 
-      status: e.status, 
+    return {
+      status: e.status,
       error: errorMessage
     }
   }
@@ -53,7 +53,7 @@ const removeBlog = async (data) => {
   const config = {
     headers: { Authorization: token }
   }
-  
+
   try {
     const request = await axios.delete(`${baseUrl}/${data.id}`, config)
     console.log(request.status)
@@ -61,8 +61,8 @@ const removeBlog = async (data) => {
   } catch (e) {
     const errorMessage = e.status === 400 ? e.response.data.error : e.response.data.match(/<pre>([^<]+)/)[1]
     console.log('Error ', errorMessage)
-    return { 
-      status: e.status, 
+    return {
+      status: e.status,
       error: errorMessage
     }
   }

@@ -1,4 +1,4 @@
-const Notification = ({message, styleMessage}) => {
+const Notification = ({ message, styleMessage }) => {
 console.log('Called Notification component with message', message)
   if (message === null) {
     return null

@@ -27,8 +27,8 @@ const App = () => {
     console.log('function showMessageCalled',message,styleMessage)
     setUserMessage(message)
     setUserStyleMessage(styleMessage)
-    
-    setTimeout(()=>{ 
+
+    setTimeout(() => {
       setUserMessage(null)
     }, 5000)
   }
@@ -37,8 +37,11 @@ const App = () => {
     event.preventDefault()
 
     try {
-      const user = await loginService.login({username, password})
-      window.localStorage.setItem('loggedBlogsApi', JSON.stringify(user))
+      const user = await loginService.login({ username, password })
+      window.localStorage.setItem(
+        'loggedBlogsApi',
+        JSON.stringify(user)
+      )
       blogService.setToken(user.token)
       setUser(user)
       setUsername('')
@@ -109,7 +112,7 @@ const App = () => {
     if (user) {
       blogService.getAll().then(blogs =>
         setBlogs( blogs )
-      )  
+      )
     }
   }, [user,reload])
 
@@ -121,12 +124,12 @@ const App = () => {
       />
       {
         user
-        ? 
+        ?
           <>
             <h2>blogs</h2>
             <p>{user.name} logged in</p>
             <button onClick={handleLogout}>Logout</button>
-            <Toggable 
+            <Toggable
               btnLabel={newBlogEntryLabels}
             >
               <BlogForm

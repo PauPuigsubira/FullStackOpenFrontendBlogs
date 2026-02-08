@@ -38,7 +38,7 @@ const BlogForm = ({
             className='width-200'
             placeholder="Name of the blog"
             value={blogName}
-            onChange={({target}) => setBlogName(target.value)}
+            onChange={({ target }) => setBlogName(target.value)}
           />
         </label>
         <label>
@@ -48,7 +48,7 @@ const BlogForm = ({
             className='width-200'
             placeholder="Author of the blog"
             value={blogAuthor}
-            onChange={({target}) => setBlogAuthor(target.value)}
+            onChange={({ target }) => setBlogAuthor(target.value)}
           />
         </label>
         <label>
@@ -58,7 +58,7 @@ const BlogForm = ({
             className='width-200'
             placeholder="blog's URL"
             value={blogURL}
-            onChange={({target}) => setBlogURL(target.value)}
+            onChange={({ target }) => setBlogURL(target.value)}
           />
         </label>
       </fieldset>

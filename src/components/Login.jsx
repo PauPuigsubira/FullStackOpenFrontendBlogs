@@ -1,8 +1,8 @@
 const Login = ({
-  username, 
-  setUsername, 
-  password, 
-  setPassword, 
+  username,
+  setUsername,
+  password,
+  setPassword,
   handleSubmit
 }) => {
   return (
@@ -15,7 +15,7 @@ const Login = ({
           type="text"
           placeholder="testuser"
           value={username}
-          onChange={({target}) => setUsername(target.value)}
+          onChange={({ target }) => setUsername(target.value)}
         />
       </label>
       <label>
@@ -24,7 +24,7 @@ const Login = ({
           type="password"
           placeholder="Test@123"
           value={password}
-          onChange={({target}) => setPassword(target.value)}
+          onChange={({ target }) => setPassword(target.value)}
         />
       </label>
       <input

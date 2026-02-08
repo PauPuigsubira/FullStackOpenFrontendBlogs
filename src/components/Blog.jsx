@@ -15,22 +15,22 @@ const BlogList = ({ blogs, handleLike, user, handleRemove }) => {
         .sort((a, b) => b.likes - a.likes)
         .map(blog =>
         <li key={blog.id}>
-          <Blog 
+          <Blog
             blog={blog}
             handleLike={handleLike}
             user={user}
             handleRemove={handleRemove}
-            showFull={showFull} 
+            showFull={showFull}
             setShowFull={setShowFull}
           />
         </li>
       )
     }
     </ul>
-  </section>  
+  </section>
 )}
 
-const Blog = ({ blog, handleLike, user, handleRemove, showFull, setShowFull }) => { 
+const Blog = ({ blog, handleLike, user, handleRemove, showFull, setShowFull }) => {
 
   const blogStyle = {
     paddingTop: 10,
@@ -53,12 +53,12 @@ const Blog = ({ blog, handleLike, user, handleRemove, showFull, setShowFull }) =
       handleRemove(blog)
     }
   }
-  
+
   return (
     <div className='blog-card' style={blogStyle}>
       { showFull === blog.id
         ?
-          <> 
+          <>
             <p>{blog.title}
               <button onClick={() => setShowFull(null)}>
                 {'Hide'}
@@ -83,7 +83,7 @@ const Blog = ({ blog, handleLike, user, handleRemove, showFull, setShowFull }) =
             </button>
           </p>
       }
-    </div>  
+    </div>
   )
 }
 

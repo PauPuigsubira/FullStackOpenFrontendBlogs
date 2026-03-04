@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react'
-import BlogList from './components/Blog'
+import { BlogList } from './components/Blog'
 import BlogForm from './components/BlogForm'
 import Login from './components/Login'
 import Notification from './components/Notification'

@@ -16,6 +16,7 @@ const BlogList = ({ blogs, handleLike, user, handleRemove }) => {
         .map(blog =>
         <li key={blog.id}>
           <Blog
+            className='blog-short'
             blog={blog}
             handleLike={handleLike}
             user={user}
@@ -86,5 +87,5 @@ const Blog = ({ blog, handleLike, user, handleRemove, showFull, setShowFull }) =
     </div>
   )
 }
-
-export default BlogList
+  
+export { Blog, BlogList }

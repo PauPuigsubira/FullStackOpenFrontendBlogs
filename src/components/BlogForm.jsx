@@ -27,7 +27,7 @@ const BlogForm = ({
   }
 
   return (
-    <form onSubmit={newEntry} className='user-card'>
+    <form onSubmit={newEntry} aria-label='new-blog-form' className='user-card'>
       <h2>{formTitle}</h2>
       <fieldset>
         <legend>Blog Entry Data</legend>

@@ -114,6 +114,8 @@ const App = () => {
         setBlogs( blogs )
       )
     }
+            console.log('Use Effect blog list received',blogs)
+
   }, [user,reload])
 
   return (

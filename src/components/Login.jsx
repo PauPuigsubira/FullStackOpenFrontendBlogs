@@ -8,7 +8,7 @@ const Login = ({
   return (
     <section>
       <h2>Log in to application</h2>
-      <form onSubmit={handleSubmit} className="user-card">
+      <form onSubmit={handleSubmit} aria-label="login" className="user-card">
       <label>
         Username:
         <input

@@ -13,7 +13,10 @@ const BlogList = ({ blogs, handleLike, user, handleRemove }) => {
     {
       blogs
         .sort((a, b) => b.likes - a.likes)
-        .map(blog =>
+        .map(blog => {
+          console.log('Blog List display blog',blog)
+
+          return (
         <li key={blog.id}>
           <Blog
             className='blog-short'
@@ -24,7 +27,7 @@ const BlogList = ({ blogs, handleLike, user, handleRemove }) => {
             showFull={showFull}
             setShowFull={setShowFull}
           />
-        </li>
+        </li>)}
       )
     }
     </ul>
@@ -70,8 +73,8 @@ const Blog = ({ blog, handleLike, user, handleRemove, showFull, setShowFull }) =
             <p>{blog.likes} likes
               <button onClick={addNewLike}>Like</button>
             </p>
-            <p>Added by {blog.user.name}</p>
-            { user.username === blog.user.username &&
+            <p>Added by {blog.username.name}</p>
+            { user.username === blog.username.username &&
               <button
                 onClick = { removeBlog}
               >Remove</button>
@@ -86,6 +89,7 @@ const Blog = ({ blog, handleLike, user, handleRemove, showFull, setShowFull }) =
       }
     </div>
   )
+
 }
   
 export { Blog, BlogList }

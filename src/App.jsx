@@ -46,7 +46,7 @@ const App = () => {
       setUser(user)
       setUsername('')
       setPassword('')
-      showMessage('Login successfull', 'success')
+      showMessage(`Welcome ${user.name}`, 'success')
     } catch (e) {
       showMessage(e.message,'error')
     }

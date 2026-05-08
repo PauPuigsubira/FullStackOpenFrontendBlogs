@@ -16,7 +16,7 @@ describe('BlogForm Component', () => {
       <BlogForm
         formTitle={formTitle}
         handleSubmit={handleSubmit}
-        //setNoVisible={mockFunction}
+        setNoVisible={mockFunction}
       />
     ).container
   })
